@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.png" width="100%" alt="homebrew-tap. A blueprint drawing sheet: a release feeds a formula into the tap, and brew install takes it to your Mac in one line, no Rust needed. Homebrew formulas for telchine tools. Notes: 1. Brew install. 2. agent-p2p install. 3. Brew upgrade. 4. Keep working.">
+  <img src=".github/assets/banner.png" width="100%" alt="homebrew-tap. A blueprint drawing sheet: a beer tap with a TELCHINE handle pours into a pint glass. Telchine tools, poured as prebuilt binaries for macOS and Linux. Notes: 1. Brew tap. 2. Brew install. 3. Your machine. 4. Brew upgrade.">
 </p>
 
 <p align="center">
