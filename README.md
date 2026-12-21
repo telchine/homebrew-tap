@@ -14,11 +14,12 @@ Homebrew formulas for [telchine](https://github.com/telchine) tools. Each formul
 ## Install
 
 ```sh
+brew trust telchine/tap
 brew install telchine/tap/agent-p2p
 agent-p2p install
 ```
 
-`agent-p2p install` sets up your coding agents. `brew upgrade agent-p2p`, or `agent-p2p update`, gets the latest release.
+Homebrew asks you to trust a tap before it loads formulas from outside its own. `agent-p2p install` sets up your coding agents. `brew upgrade agent-p2p`, or `agent-p2p update`, gets the latest release.
 
 ## Formulas
 
